@@ -1,0 +1,19 @@
+{
+  "name": "Raven-Skills-X",
+  "category": "أدوات",
+  "description": "مستودع كامل فية 280 skills خاصة كلود كود",
+  "image": "cover.png",
+  "date": "2027-1-1",
+  "readme": "README.md",
+  "download": "files.zip",
+  "files": ["README.md", "cover.png", "files.zip"],
+  "releases": [
+    {
+      "version": "v1.5",
+      "date": "2026-12-31",
+      "notes": "الإصدار الأول.",
+      "download": "files.zip",
+      "label": "تنزيل الإصدار (ZIP)"
+    }
+  ]
+}
