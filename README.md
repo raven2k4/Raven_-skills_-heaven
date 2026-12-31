@@ -1,33 +1,55 @@
-# Raven Skills heaven
+<p align="center">
+  <img src="banner.png" alt="Raven Skills Heaven" width="100%">
+</p>
 
-مجموعة من 280 سكيل منسوخة من 13 مستودع على GitHub بتاريخ 2026-12-31.
+<h1 align="center">Raven Skills Heaven</h1>
 
-## شنو هو السكيل؟
-مجلد بيه ملف `SKILL.md` يشرح للوكيل شلون يسوي شغلة معينة، ووياه أحياناً سكربتات ومراجع.
+<p align="center">280 AI agent skills · 13 repositories · 9 categories</p>
 
-## التثبيت
-انسخ مجلد السكيل كامل إلى:
-- Claude Code: `~/.claude/skills/` أو `.claude/skills/` داخل المشروع
-- أدوات ثانية: `.agents/skills/` أو `.github/skills/` (حسب الأداة)
+<div dir="rtl">
 
-لا تثبت الكل مرة وحدة، اختار اللي تحتاجه.
-
-## أبدأ منين؟
-`systematic-debugging` و`brainstorming` و`test-driven-development` و`frontend-design` و`skill-creator`، وللألعاب `threejs-scene-setup` و`threejs-gltf-loading`.
+مكتبة تجمع سكيلز لوكلاء الذكاء الاصطناعي من مستودعات على GitHub، مرتبة حسب الأقسام. السكيل هو مجلد بيه ملف `SKILL.md` يعلّم الوكيل شلون ينجز مهمة معينة.
 
 ## الأقسام
-- `01-planning`: التخطيط وسير العمل (21)
-- `02-engineering`: هندسة البرمجيات والاختبار (47)
-- `03-design-frontend`: التصميم والواجهات (17)
-- `04-game-dev`: تطوير الألعاب (82)
-- `05-security`: الأمن ومراجعة الكود (98)
-- `06-backend-data`: الخوادم وقواعد البيانات (2)
-- `07-writing-research`: الكتابة والبحث (6)
-- `08-diagrams-media`: المخططات والوسائط (3)
-- `09-agent-building`: بناء السكيلز والوكلاء (4)
+
+| القسم | العدد | التحميل |
+|---|---|---|
+| التخطيط وسير العمل | 21 | [Raven-Planning.zip](Raven-Planning.zip) |
+| هندسة البرمجيات | 47 | [Raven-Engineering.zip](Raven-Engineering.zip) |
+| التصميم والواجهات | 17 | [Raven-Design.zip](Raven-Design.zip) |
+| تطوير الألعاب | 82 | [Raven-GameDev.zip](Raven-GameDev.zip) |
+| الأمن ومراجعة الكود | 98 | [Raven-Security.zip](Raven-Security.zip) |
+| قواعد البيانات | 2 | [Raven-Databases.zip](Raven-Databases.zip) |
+| الكتابة والبحث | 6 | [Raven-Writing.zip](Raven-Writing.zip) |
+| المخططات والوسائط | 3 | [Raven-Diagrams-Media.zip](Raven-Diagrams-Media.zip) |
+| بناء السكيلز والوكلاء | 4 | [Raven-Agent-Building.zip](Raven-Agent-Building.zip) |
+
+## طريقة الاستخدام
+
+1. حمّل ملف القسم اللي تريده وفكه.
+2. من مجلد `skills` فك السكيل اللي تحتاجه.
+3. انسخ مجلده إلى `.claude/skills/` أو `.agents/skills/`.
 
 ## تنبيه
-السكيلز كتبها ناس ثانيين. اقرأ `SKILL.md` والسكربتات قبل ما تشغلها.
-بعضها يعتمد على أدوات أو ملفات من مستودعه الأصلي، وما جربتها كلها.
 
-شوف `INDEX.md` للفهرس و`SOURCES.md` للمصادر و`LICENSES/` للرخص.
+اقرأ `SKILL.md` والسكربتات قبل التشغيل. السكيلز ما مجربة، وبعضها يحتاج أدوات من مستودعه الأصلي.
+
+## المصادر والحقوق
+
+الحقوق لأصحابها الأصليين، ورخصة كل مصدر موجودة داخل ملفات الأقسام بمجلد `LICENSES`.
+
+</div>
+
+- [anthropics/skills](https://github.com/anthropics/skills)
+- [obra/superpowers](https://github.com/obra/superpowers)
+- [mattpocock/skills](https://github.com/mattpocock/skills)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+- [trailofbits/skills](https://github.com/trailofbits/skills)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+- [supabase/agent-skills](https://github.com/supabase/agent-skills)
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- [tt-a1i/archify](https://github.com/tt-a1i/archify)
